@@ -1,0 +1,145 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #fdfdfd;
+    --text-black: #201f1f;
+    --text-gray-title: #363636;
+    --text-gray-p: #545353;
+    --text-color-hover: #b5b4b4;
+}
+
+body {
+    background: var(--primary-color);
+}
+
+#tripme, .p-tripme, #meetus, .contact, #advice, .p-advice {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Banner */
+
+.banner {
+    background: url("./imgs/imgbanner.jpeg") no-repeat center;
+}
+
+.banner div {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.banner div h1 {
+    font-size: 4rem;
+    margin-top: 160px;
+    color: white;
+    text-shadow: 0px 3px 2px black;
+}
+
+.banner div p {
+    font-size: 1.8rem;
+    margin-top: 20px;
+    padding-bottom: 200px;
+    color: white;
+    text-shadow: 0px 3px 2px black;
+    font-weight: bold;
+}
+
+.banner div nav {
+    display: flex;
+    gap: 100px;
+    margin-top: 30px;
+    font-size: 1.4rem;
+}
+
+.banner div nav a {
+    text-decoration: none;
+    color: white;
+    text-shadow: 0px 2px 1px black;
+}
+
+.banner div nav a:hover {
+    color: var(--text-color-hover);
+    transition: color 0.7s;
+}
+
+/* TripMe */
+#tripme {
+   gap: 30px;
+}
+
+.title-tripme {
+    margin-top: 40px;
+}
+
+.title-tripme h2 {
+    font-size: 2.5rem;
+    color: var(--text-gray);
+}
+
+.p-tripme {
+    width: 60%;
+    gap: 20px;
+    font-size: 1.2rem;
+    color: var(--text-gray-p);
+    margin-bottom: 40px;
+}
+
+/* MeetUs */
+#meetus {
+    gap: 20px;
+}
+
+.title-meetus h2{
+    font-size: 2.3rem;
+    color: var(--text-gray-title);
+}
+
+.contact {
+    gap: 10px;
+    color: var(--text-gray-p);
+    font-size: 1.2rem;
+}
+
+iframe {
+    width: 60%;
+    border-radius: 4px;
+}
+
+/* Advice */
+.title-advice {
+    margin: 30px 0 20px 0;
+    font-size: 1.5rem;
+    color: var(--text-gray-title);
+}
+
+.p-advice {
+    color: var(--text-gray-p);
+    gap: 5px;
+    font-size: 1.1rem;
+}
+
+.list {
+    margin-top: 20px;
+}
+
+.list ol {
+    list-style: circle;
+    font-size: 1.2rem;
+    color: var(--text-gray-p);
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    margin: 25px 0;
+    color: var(--text-black);
+    font-size: 1.1rem;
+}
